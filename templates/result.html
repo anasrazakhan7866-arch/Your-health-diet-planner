@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diet & Exercise Plan</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>Hello, {{ name }}!</h1>
+    <p>Your Diet & Exercise Plan</p>
+</header>
+
+<div class="container">
+
+    <h2>Diet Plan</h2>
+    {% for plan in plans %}
+    <div class="result-card">
+        <div class="icon">🥗</div>
+        <div>
+            <h3>{{ plan.name }}</h3>
+            <p>Calories: {{ plan.calories }} kcal</p>
+        </div>
+    </div>
+    {% endfor %}
+
+    <h2>Exercises</h2>
+    {% for exercise in exercises %}
+    <div class="exercise-popup-wrapper">
+        <input type="checkbox" id="ex{{ loop.index }}">
+        <label for="ex{{ loop.index }}" class="exercise-label">
+            {{ exercise.icon }} {{ exercise.name }} ({{ exercise.duration }})
+        </label>
+        <div class="exercise-popup">
+            <h3>{{ exercise.name }}</h3>
+            <p><strong>Instruction:</strong> <span class="highlight">{{ exercise.instruction }}</span></p>
+            <p><strong>Workout Duration:</strong> <span class="highlight">{{ exercise.duration }}</span></p>
+            <p><strong>Recommended Break:</strong> <span class="highlight">{{ exercise.rest }}</span></p>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width:100%"></div>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+
+    <a href="/" class="back-btn">Go Back</a>
+
+</div>
+
+<footer>
+    Need Help? Contact our Help Desk: 
+    <a href="mailto:anasrazakhan7866@gmail.com">anasrazakhan7866@gmail.com</a>
+</footer>
+
+</body>
+</html>

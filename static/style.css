@@ -1,0 +1,223 @@
+/* ---------- Global Styles ---------- */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #121212;
+    color: #e0e0e0;
+}
+
+/* ---------- Header ---------- */
+header {
+    text-align: center;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, #1f1f1f, #121212);
+    color: #00e676;
+    font-size: 2.2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-shadow: 0 0 10px #00e676;
+}
+
+header p {
+    font-size: 1.1rem;
+    color: #ffd54f;
+    margin-top: 0.3rem;
+}
+
+/* ---------- Container ---------- */
+.container {
+    max-width: 650px;
+    margin: 2rem auto;
+    background: #1f1f1f;
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.9);
+}
+
+/* ---------- Form Elements ---------- */
+label {
+    margin-top: 1rem;
+    display: block;
+    font-weight: bold;
+    color: #ffd54f;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 0.75rem;
+    margin-top: 0.4rem;
+    border-radius: 12px;
+    border: none;
+    background: #292929;
+    color: #fff;
+    font-size: 1rem;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #00e676;
+    outline-offset: 2px;
+}
+
+button {
+    margin-top: 1.5rem;
+    background: linear-gradient(135deg, #00e676, #00c853);
+    color: #121212;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,230,118,0.6);
+}
+
+/* ---------- Motivational Quote ---------- */
+.quote-highlight {
+    background: linear-gradient(135deg, #ffd54f, #ffb300);
+    color: #1a1a1a;
+    padding: 1.5rem;
+    margin: 1.8rem auto;
+    border-radius: 14px;
+    font-weight: 900;
+    font-size: 1.15rem;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(255, 193, 7, 0.9);
+}
+
+/* ---------- Diet Result Cards ---------- */
+.result-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: linear-gradient(135deg, #262626, #1b1b1b);
+    padding: 1.2rem;
+    margin: 1rem 0;
+    border-radius: 18px;
+    box-shadow: 0 0 18px rgba(0,0,0,0.6);
+}
+
+.icon {
+    font-size: 2.5rem;
+    background: linear-gradient(135deg, #00e676, #00c853);
+    color: #121212;
+    padding: 0.6rem 1rem;
+    border-radius: 14px;
+}
+
+/* ---------- Exercise Pop-Up (CSS Only) ---------- */
+.exercise-popup-wrapper {
+    margin: 1rem 0;
+    position: relative;
+}
+
+.exercise-popup-wrapper input {
+    display: none;
+}
+
+.exercise-label {
+    display: block;
+    background: #00e676;
+    color: #121212;
+    padding: 0.8rem 1rem;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+    margin-bottom: 0.3rem;
+}
+
+.exercise-label:hover {
+    transform: translateY(-2px);
+}
+
+.exercise-popup {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease, padding 0.5s ease;
+    background: #292929;
+    border-radius: 14px;
+    padding: 0 1rem;
+    box-shadow: 0 6px 20px rgba(0,230,118,0.4);
+}
+
+.exercise-popup-wrapper input:checked ~ .exercise-popup {
+    max-height: 500px;
+    padding: 1rem;
+}
+
+.exercise-popup ul {
+    margin-left: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+.exercise-popup p {
+    margin: 0.4rem 0;
+}
+
+/* Progress bar */
+.progress-bar {
+    background: #2c2c2c;
+    height: 10px;
+    border-radius: 8px;
+    margin-top: 0.5rem;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #00e676;
+    border-radius: 8px;
+}
+
+/* Highlighted instructions, duration, breaks */
+.highlight {
+    background: linear-gradient(135deg, #ffd54f, #ffb300);
+    color: #1a1a1a;
+    padding: 0.2rem 0.5rem;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* ---------- Back Button ---------- */
+.back-btn {
+    display: inline-block;
+    margin-top: 1.5rem;
+    background: #00e676;
+    color: #121212;
+    padding: 0.7rem 1.3rem;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: #1f1f1f;
+    color: #00e676;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    box-shadow: 0 -6px 18px rgba(0,0,0,0.7);
+}
+
+footer a {
+    color: #ffd54f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+    .container {
+        padding: 1.8rem;
+        margin: 1rem;
+    }
+    header {
+        font-size: 1.8rem;
+    }
+}

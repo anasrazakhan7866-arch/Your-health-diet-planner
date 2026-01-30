@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health & Diet Planner</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    Health & Diet Planner
+    <p>Enter your details to get a personalized plan</p>
+</header>
+
+<div class="container">
+    <form method="POST">
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" placeholder="Enter your name" required>
+
+        <label for="age">Age</label>
+        <input type="number" name="age" id="age" placeholder="Enter your age" required>
+
+        <label for="weight">Weight (kg)</label>
+        <input type="number" name="weight" id="weight" placeholder="Enter your weight" step="0.1" required>
+
+        <label for="goal">Fitness Goal</label>
+        <select name="goal" id="goal" required>
+            <option value="">Select Goal</option>
+            <option value="weight loss">Weight Loss</option>
+            <option value="weight gain">Weight Gain</option>
+        </select>
+
+        <label for="budget">Monthly Budget (₹)</label>
+        <input type="number" name="budget" id="budget" placeholder="Enter your budget" required>
+
+        <div class="quote-highlight">
+            "Consistency is the key to a healthier you! 💪"
+        </div>
+
+        <button type="submit">Get Plan</button>
+    </form>
+</div>
+
+<footer>
+    Need Help? Contact our Help Desk: 
+    <a href="mailto:anasrazakhan7866@gmail.com">anasrazakhan7866@gmail.com</a>
+</footer>
+
+</body>
+</html>
